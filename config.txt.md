@@ -20,8 +20,8 @@ TODO: Add example channels to this example
 
 ---
 
-Advanced Settings
------------------
+Advanced Settings (not necessary for most users)
+------------------------------------------------
 
 ---
 
