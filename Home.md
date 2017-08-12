@@ -9,7 +9,7 @@ Home to all information about VDJartnet
 Download
 --------
 
-You can download the latest version [here](https://github.com/VDJartnet/VDJartnet/releases/latest)
+You can download the latest version [here](http://www.kepler22b.uk/vdjartnet/download.html)
 
 ---
 
