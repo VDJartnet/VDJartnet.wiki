@@ -5,6 +5,13 @@ The config.txt file is used to configure what VDJartnet sends on the 512 DMX cha
 The first line contains the IP address to which you want to send the Art-Net data, if you are controlling lighting software on the same pc then use `127.0.0.1`
 
 ---
+You can control the timing of the packets that are sent using the `+C` and `+T` options which are of the form `+C50`
+
+The `+C` option controls how often the plugin scans for new values, the default is 50ms. 
+
+The `+T` option controls how many packets are skipped before an unchanged packet is sent, when a value changes causes a packet to be sent immediately but otherwise packets are not send until the number of packets configured by this option have been skipped, the default is 10 packets.
+
+---
 
 Subsequent lines are of the form:
 `xxx~<VDJscript command>`
