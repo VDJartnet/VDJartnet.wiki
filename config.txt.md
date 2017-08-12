@@ -20,7 +20,9 @@ where xxx is a 3 digit channel number from 001 to 512 inclusive and <VDJscript c
 ---
 
 An example config.txt with which you could start would be:
-
 ```
-TODO: Add example config.txt
+127.0.0.1
++C40
++T20
+TODO: Add example channels to this example
 ```
