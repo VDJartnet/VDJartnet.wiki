@@ -1,8 +1,6 @@
 [Home](Home)
 ------------
 
----
-
 Documentation
 -------------
 
@@ -13,5 +11,7 @@ Documentation
 [config.txt](config.txt)
 
 [presets.txt](presets.txt)
+
+[VDJscript Commands](VDJscript-Commands)
 
 [How to use with QLC+](QLC-usage)
