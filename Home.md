@@ -18,5 +18,3 @@ Documentation
 [presets.txt](presets.txt)
 
 [How to use with QLC+](QLC+ usage)
-
----
