@@ -9,7 +9,7 @@ Home to all information about VDJartnet
 Documentation
 -------------
 
-[[Installation|Installation]]
+[Installation](Installation)
 
 [[Config Tool|Config Tool]]
 
