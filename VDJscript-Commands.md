@@ -3,5 +3,6 @@ VDJscript commands must be valid, single line, VDJscript commands as documented 
 ---
 
 Valid examples would be:
+------------------------
 
 TODO: give some helpful examples
