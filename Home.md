@@ -9,7 +9,7 @@ Home to all information about VDJartnet
 Download
 --------
 
--[Latest Mac version](https://github.com/VDJartnet/VDJartnet/releases/latest/VDJartnet.bundle.zip)
+-[Latest Mac version](https://github.com/VDJartnet/VDJartnet/releases/latest/download/VDJartnet.bundle.zip)
 -[Latest Windows version](https://github.com/VDJartnet/VDJartnet/releases/download/latest/VDJartnet.dll)
 
 ---
