@@ -1,4 +1,4 @@
-The config.txt file is used to configure what VDJartnet sends on the 512 DMX channels
+The config.txt file is used to configure what VDJartnet sends on the 512 Art-Net channels
 
 ---
 
