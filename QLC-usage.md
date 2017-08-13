@@ -6,4 +6,4 @@ Otherwise you simply want to enable, under the `Inputs/Outputs` tab in QLC+, the
 
 ---
 
-To connect a Virtual Console Widget to an ArtNet channel simply right click and select
+To connect a Virtual Console Widget to an ArtNet channel simply right click and select `Widget Properties`. Then, in the `External Input` section, press the `Choose...` button. Now click the triangle next to the universe from earlier (labeled `ArtNet/127.0.0.1`) and double click the text `<Double click here to enter channel number manually>` and enter the channel number from 1 to 512 inclusive.
