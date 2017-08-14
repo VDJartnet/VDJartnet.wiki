@@ -30,3 +30,5 @@ You can control the timing of the packets that are sent using the `+C` and `+T` 
 The `+C` option controls how often the plugin scans for new values, the default is 50ms. 
 
 The `+T` option controls how many packets are skipped before an unchanged packet is sent, when a value changes causes a packet to be sent immediately but otherwise packets are not send until the number of packets configured by this option have been skipped, the default is 10 packets.
+
+Adjusting these parameters could help if your PC runs slowly when the plugin is running, or if your lighting software cannot keep up with the data rate. Adjusting the skip option could also be useful if the lighting software is not on the same PC and you are sending packets over a network connection.
